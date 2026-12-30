@@ -3,7 +3,7 @@
 import { OppiaLogo } from '@/components/icons/oppia/OppiaLogo';
 import { MenuButton } from './MenuButton';
 import { LanguageButton } from './LanguageButton';
-import { DiscoverLink } from './DiscoverLink';
+import { BookCallLink } from './BookCallLink';
 
 interface NavbarTopBarProps {
   isMenuOpen: boolean;
@@ -39,7 +39,7 @@ export function NavbarTopBar({
         <OppiaLogo width={140} height={40} className="h-8 w-auto" priority />
       </a>
       <div className="flex items-center gap-4">
-        <DiscoverLink />
+        <BookCallLink />
         <LanguageButton />
       </div>
     </div>

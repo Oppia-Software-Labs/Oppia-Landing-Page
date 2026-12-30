@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import { OppiaLogo } from '@/components/icons/oppia/OppiaLogo';
 import { LanguageButton } from './LanguageButton';
-import { DiscoverLink } from './DiscoverLink';
+import { BookCallLink } from './BookCallLink';
 import { useAppStore } from '@/store/store';
 import { useTranslations } from '@/i18n/i18n';
 import { useSmoothScroll } from '@/hooks/useSmoothScroll';
@@ -21,8 +21,10 @@ export function NavTopBar({ onToggle, isActive }: NavTopBarProps) {
   const { scrollToElement } = useSmoothScroll();
 
   const handleLogoClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    e.preventDefault();
     closeMenu();
+    // Outside the landing, let the link go back home.
+    if (window.location.pathname !== '/') return;
+    e.preventDefault();
     scrollToElement('#hero', 0);
   };
 
@@ -50,7 +52,7 @@ export function NavTopBar({ onToggle, isActive }: NavTopBarProps) {
         <span className="twostep-nav__menu-text">{t('navbar.menu')}</span>
       </motion.button>
       <motion.a
-        href="#hero"
+        href="/"
         onClick={handleLogoClick}
         className="twostep-nav__logo"
         variants={navbarVariants.logo}
@@ -58,11 +60,11 @@ export function NavTopBar({ onToggle, isActive }: NavTopBarProps) {
         <OppiaLogo width={120} height={40} className="twostep-nav__logo-svg max-sm:!w-[90px] max-sm:!h-[28px]" />
       </motion.a>
       <motion.div
-        className="flex items-center gap-3 max-[389px]:gap-1.5"
+        className="flex items-center gap-2 max-[389px]:gap-1.5 md:-mr-1.5"
         variants={navbarVariants.topButtons}
       >
         <div className="hidden sm:block">
-          <DiscoverLink />
+          <BookCallLink />
         </div>
         <div className="hidden sm:block">
           <LanguageButton />
