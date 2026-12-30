@@ -2,11 +2,13 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
+import { ArrowUpRight } from 'lucide-react';
 import { useAppStore } from '@/store/store';
 import { useTranslations } from '@/i18n/i18n';
 import { OppiaLogo } from '@/components/icons/oppia/OppiaLogo';
 import { SOCIAL_LINKS, CTA_SOCIAL_LINKS } from '@/constants/socialLinks';
 import { CTA_CONFIG } from '@/constants/cta';
+import { BOOK_CALL_URL } from '@/constants/booking';
 import { SocialCard } from './SocialCard';
 import { XformerlyTwitter } from '@/components/icons/social-media/X';
 import { LinkedIn } from '@/components/icons/social-media/Linkedin';
@@ -90,6 +92,17 @@ export function CTA() {
                 className="grid grid-cols-2 gap-2"
                 variants={ctaVariants.socialCards}
               >
+                <motion.div variants={ctaVariants.socialCard} className="col-span-2">
+                  <a
+                    href={BOOK_CALL_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between rounded-lg bg-white px-4 py-3 text-sm font-medium text-black transition-colors hover:bg-[#e4e4e7]"
+                  >
+                    {t('cta.bookCall')}
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                </motion.div>
                 {CTA_SOCIAL_LINKS.map((social) => (
                   <motion.div key={social.href} variants={ctaVariants.socialCard}>
                     <SocialCard href={social.href} label={t(social.labelKey)} />
@@ -100,7 +113,7 @@ export function CTA() {
 
             {/* Right Side - Large Social Icons */}
             <motion.div
-              className="flex items-center justify-center lg:justify-end pl-0 lg:pl-6"
+              className="flex items-center justify-center xl:pl-8"
               variants={ctaVariants.rightSide}
             >
               <motion.div
@@ -112,11 +125,11 @@ export function CTA() {
                   href={SOCIAL_LINKS.INSTAGRAM}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.translateY}`}
+                  className={`${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.size} ${CTA_CONFIG.LARGE_ICONS_XL.INSTAGRAM.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.translateY}`}
                   aria-label="Visit our Instagram"
                   variants={ctaVariants.socialIcon}
                 >
-                  <InstagramIcon className={`${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.iconSize} text-white`} />
+                  <InstagramIcon className={`${CTA_CONFIG.LARGE_ICONS.INSTAGRAM.iconSize} ${CTA_CONFIG.LARGE_ICONS_XL.INSTAGRAM.iconSize} text-white`} />
                 </motion.a>
 
                 {/* X/Twitter */}
@@ -124,11 +137,11 @@ export function CTA() {
                   href={SOCIAL_LINKS.TWITTER}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${CTA_CONFIG.LARGE_ICONS.TWITTER.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.TWITTER.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.TWITTER.translateY}`}
+                  className={`${CTA_CONFIG.LARGE_ICONS.TWITTER.size} ${CTA_CONFIG.LARGE_ICONS_XL.TWITTER.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.TWITTER.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.TWITTER.translateY}`}
                   aria-label="Visit our X (Twitter)"
                   variants={ctaVariants.socialIcon}
                 >
-                  <XformerlyTwitter className={`${CTA_CONFIG.LARGE_ICONS.TWITTER.iconSize} text-white`} />
+                  <XformerlyTwitter className={`${CTA_CONFIG.LARGE_ICONS.TWITTER.iconSize} ${CTA_CONFIG.LARGE_ICONS_XL.TWITTER.iconSize} text-white`} />
                 </motion.a>
 
                 {/* Discord */}
@@ -136,11 +149,11 @@ export function CTA() {
                   href={SOCIAL_LINKS.DISCORD}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${CTA_CONFIG.LARGE_ICONS.DISCORD.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.DISCORD.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.DISCORD.translateY}`}
+                  className={`${CTA_CONFIG.LARGE_ICONS.DISCORD.size} ${CTA_CONFIG.LARGE_ICONS_XL.DISCORD.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.DISCORD.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.DISCORD.translateY}`}
                   aria-label="Join our Discord"
                   variants={ctaVariants.socialIcon}
                 >
-                  <DiscordIcon className={`${CTA_CONFIG.LARGE_ICONS.DISCORD.iconSize} text-white`} />
+                  <DiscordIcon className={`${CTA_CONFIG.LARGE_ICONS.DISCORD.iconSize} ${CTA_CONFIG.LARGE_ICONS_XL.DISCORD.iconSize} text-white`} />
                 </motion.a>
 
                 {/* LinkedIn */}
@@ -148,11 +161,11 @@ export function CTA() {
                   href={SOCIAL_LINKS.LINKEDIN}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${CTA_CONFIG.LARGE_ICONS.LINKEDIN.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.LINKEDIN.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.LINKEDIN.translateY}`}
+                  className={`${CTA_CONFIG.LARGE_ICONS.LINKEDIN.size} ${CTA_CONFIG.LARGE_ICONS_XL.LINKEDIN.size} rounded-xl max-md:rounded-lg bg-[#FFFFFF]/16 backdrop-blur-sm border-2 border-white flex items-center justify-center p-1.5 max-md:p-1 ${CTA_CONFIG.LARGE_ICONS.LINKEDIN.rotation} transition-all hover:bg-[#FFFFFF]/24 hover:scale-105 ${CTA_CONFIG.LARGE_ICONS.LINKEDIN.translateY}`}
                   aria-label="Visit our LinkedIn"
                   variants={ctaVariants.socialIcon}
                 >
-                  <LinkedIn className={`${CTA_CONFIG.LARGE_ICONS.LINKEDIN.iconSize} text-white`} />
+                  <LinkedIn className={`${CTA_CONFIG.LARGE_ICONS.LINKEDIN.iconSize} ${CTA_CONFIG.LARGE_ICONS_XL.LINKEDIN.iconSize} text-white`} />
                 </motion.a>
 
               </motion.div>

@@ -31,6 +31,13 @@ export const CTA_CONFIG = {
       translateY: '-translate-y-1.5 max-md:-translate-y-1 max-[389px]:-translate-y-0.5',
     },
   },
+  /** Bigger icons for the landing CTA only, so they fill the right column on wide screens */
+  LARGE_ICONS_XL: {
+    INSTAGRAM: { size: 'xl:h-[102px] xl:w-[102px] xl:rounded-2xl', iconSize: 'xl:h-[45px] xl:w-[45px]' },
+    TWITTER: { size: 'xl:h-[120px] xl:w-[120px] xl:rounded-2xl', iconSize: 'xl:h-[55px] xl:w-[55px]' },
+    DISCORD: { size: 'xl:h-[110px] xl:w-[110px] xl:rounded-2xl', iconSize: 'xl:h-[50px] xl:w-[50px]' },
+    LINKEDIN: { size: 'xl:h-[110px] xl:w-[110px] xl:rounded-2xl', iconSize: 'xl:h-[50px] xl:w-[50px]' },
+  },
   WAVES: {
     LEFT: {
       width: 1400,
