@@ -2,7 +2,7 @@
   "navbar": {
     "discover": "Discover",
     "products": "Products",
-    "menu": "Men\u00FA",
+    "menu": "Menú",
     "closeMenu": "Cerrar",
     "changeLanguage": "Cambiar idioma",
     "menuSections": {
@@ -32,36 +32,41 @@
           "join": "Únete"
         }
       }
-    }
+    },
+    "bookCall": "Agendar llamada"
   },
   "hero": {
     "topTagline": "Clara, segura, sin adjetivos innecesarios.",
     "badge": "Crea, explora y expande lo posible.",
-    "title": "Construimos sistemas descentralizados diseñados para impacto real.",
-    "description": "Tecnología que empodera a personas, constructores y organizaciones para avanzar con confianza.",
-    "ctaPrimary": "Explorar Proyectos",
-    "ctaSecondary": "Contáctanos"
+    "title": "Crea, explora y expande lo que es posible.",
+    "description": "Una fábrica de software que ayuda a empresas y personas a resolver\nlo que necesitan con tecnología. Construimos tu software, te asesoramos, protegemos\ntus plataformas y te enseñamos a usar lo que construimos.",
+    "ctaPrimary": "Agenda una llamada",
+    "ctaSecondary": "Ver servicios"
   },
   "partners": {
     "title": "Impulsado por marcas de confianza"
   },
   "whoAreWe": {
     "title": "Quiénes somos",
-    "description": "Un estudio de tecnología e innovación. No solo creamos productos, construimos soluciones con propósito, diseñadas para marcar la diferencia.",
+    "description": "Construimos software nuevo y mejoramos el que ya tienes, para que cada cliente crezca: implementando IA, modernizando sus sistemas o empezando desde cero.",
     "cards": {
       "functionality": {
         "title": "Funcionalidad",
-        "description": "Los sistemas descentralizados solo importan cuando son utilizables, confiables y accesibles."
+        "description": "El software solo importa cuando es usable, confiable y accesible."
       },
       "simplicity": {
         "title": "Simplicidad",
-        "description": "Nos enfocamos en la claridad sobre la complejidad, y el valor a largo plazo sobre el bombo a corto plazo."
+        "description": "Claridad sobre complejidad, y valor a largo plazo sobre la moda del momento."
       },
       "purpose": {
         "title": "Propósito",
-        "description": "Creemos que la tecnología debe resolver problemas reales, haciendo la vida más fácil y ahorrando tiempo."
+        "description": "La tecnología debe resolver problemas reales, hacer la vida más fácil y ahorrar tiempo."
       }
-    }
+    },
+    "badge": "Quiénes somos",
+    "titleStart": "Una",
+    "titleHighlight": "fábrica de software",
+    "titleEnd": "de Costa Rica"
   },
   "socialMedia": {
     "title": "Redes Sociales",
@@ -69,7 +74,9 @@
   },
   "products": {
     "comingSoonCta": "Próximamente",
-    "title": "Conoce todo sobre nuestros productos",
+    "badge": "Productos",
+    "titleStart": "Conoce todo sobre nuestros",
+    "titleHighlight": "productos",
     "description": "Descubre soluciones innovadoras diseñadas para transformar cómo interactúas con las finanzas descentralizadas y los activos del mundo real.",
     "neko": {
       "name": "Neko",
@@ -103,7 +110,7 @@
     }
   },
   "footer": {
-    "description": "Construimos sistemas descentralizados con impacto real. Tecnología que empodera a personas y organizaciones.",
+    "description": "Una fábrica de software de Costa Rica. Desarrollamos, automatizamos, protegemos y asesoramos.",
     "links": {
       "title": "Enlaces",
       "partners": "Partners",
@@ -129,35 +136,49 @@
       "github": "GitHub",
       "discord": "Discord"
     },
-    "copyright": "2026 © Oppia Labs - Todos los derechos reservados"
+    "copyright": "2026 © Oppia Labs. Todos los derechos reservados.",
+    "services": {
+      "title": "Servicios"
+    },
+    "company": {
+      "title": "Empresa",
+      "whoAreWe": "Quiénes somos",
+      "projects": "Proyectos",
+      "team": "Equipo",
+      "faq": "FAQ"
+    },
+    "privacy": "Política de privacidad"
   },
   "faq": {
-    "badge": "¿Tienes preguntas?",
+    "badge": "FAQ",
     "titleLine1": "Tenemos todas las",
     "titleLine2": "respuestas que necesitas",
-    "description": "Encuentra respuestas a preguntas comunes sobre Oppia, nuestra misión, tecnología y cómo puedes involucrarte.",
+    "description": "Encuentra respuestas a preguntas comunes sobre Oppia, nuestros servicios y cómo trabajamos.",
     "faqsData": [
       {
-        "question": "¿Qué es Oppia?",
-        "answer": "Oppia Software Labs (OS Labs) es un estudio de innovación Web3 dedicado a construir soluciones descentralizadas y de código abierto con impacto en el mundo real. Creemos en la descentralización, la transparencia y el empoderamiento del usuario. Creamos tecnología que marca una diferencia significativa."
+        "question": "¿Qué hace Oppia?",
+        "answer": "Oppia Labs es una fábrica de software que ayuda a empresas y personas a resolver lo que necesitan con tecnología: construimos su software, los asesoramos, protegemos sus plataformas y les enseñamos a usar lo que construimos."
       },
       {
-        "question": "¿Cuál es la misión de Oppia?",
-        "answer": "Aprovechar el potencial de las tecnologías blockchain y Web3 para diseñar soluciones escalables e impactantes que mejoren la forma en que las personas interactúan con los sistemas cotidianos; comenzando con el bien social y expandiéndose a DeFi y más allá."
+        "question": "¿Qué servicios ofrecen?",
+        "answer": "Cuatro: desarrollamos software a medida, automatizamos procesos con IA, protegemos plataformas con pruebas de seguridad y capacitamos a personas, equipos y empresas."
       },
       {
-        "question": "¿Qué tecnologías usa Oppia?",
-        "answer": "Hemos experimentado con múltiples tecnologías en nuestros proyectos, desde Ethereum hasta Stellar y más allá. Actualmente nos enfocamos en construir en Stellar, pero siempre estamos experimentando con nuevas tecnologías y plataformas."
+        "question": "¿Trabajan con empresas pequeñas?",
+        "answer": "Sí, con empresas de cualquier tamaño. Por ejemplo, ofrecemos un pentest completo para plataformas en producción o una revisión más ligera para equipos que están empezando."
       },
       {
-        "question": "¿De qué está más orgulloso Oppia?",
-        "answer": "Nuestro compromiso de construir soluciones descentralizadas y de código abierto con impacto en el mundo real. Estamos orgullosos de ser parte de la comunidad Web3 y de construir tecnología que marca una diferencia significativa."
+        "question": "¿Cómo empezamos?",
+        "answer": "Agenda una llamada. Entendemos lo que necesitas, revisamos tus procesos si ayuda, y te enviamos un plan con alcance y precio antes de empezar."
       },
       {
-        "question": "¿Puedo contribuir a Oppia?",
-        "answer": "Sí, siempre estamos buscando nuevos colaboradores para ayudarnos a construir en nuestros proyectos de código abierto. Contáctanos si estás interesado en contribuir con Oppia o revisa nuestros proyectos en plataformas como Drips o GrantFox."
+        "question": "¿Dónde están ubicados?",
+        "answer": "En Costa Rica, trabajando con empresas de todo el país."
       }
-    ]
+    ],
+    "titleStart": "Tenemos todas las",
+    "titleHighlight": "respuestas",
+    "titleEnd": "que necesitas"
   },
   "cta": {
     "topTextLeft": "Conéctate con nuestra comunidad y mantente al día\ncon las últimas noticias.",
@@ -175,7 +196,8 @@
     "bottomDescription": "Un estudio de tecnología e innovación. No solo creamos productos, construimos soluciones con propósito, diseñadas para marcar la diferencia.",
     "bottomCtaText": "Toma el control de tus finanzas ahora",
     "discoverButton": "Descubrir",
-    "productsButton": "Productos"
+    "productsButton": "Productos",
+    "bookCall": "Agenda una llamada"
   },
   "projectPage": {
     "discoverTitle": "Descubre qué es {name}",
@@ -195,7 +217,9 @@
     }
   },
   "team": {
-    "title": "Conoce Nuestro Equipo",
+    "badge": "Equipo",
+    "titleStart": "Conoce nuestro",
+    "titleHighlight": "equipo",
     "description": "Los talentosos individuos que construyen el futuro de los sistemas descentralizados.",
     "profile": {
       "workExperience": "Experiencia laboral",
@@ -413,6 +437,83 @@
             "description": "Programa intensivo de inglés enfocado en comunicación profesional y técnica."
           }
         }
+      }
+    }
+  },
+  "services": {
+    "badge": "Servicios",
+    "titleStart": "Elige lo que tu empresa",
+    "titleHighlight": "necesita",
+    "description": "Cuatro formas de trabajar con nosotros. Empieza con una o combínalas a medida que tu empresa crece.",
+    "explore": "Explorar",
+    "items": {
+      "build": {
+        "title": "Desarrollo",
+        "short": "Software a medida para tu empresa",
+        "description": "Desde una landing page hasta el sistema que mueve tu operación. También mejoramos y modernizamos el software que ya tienes.",
+        "list": [
+          "Sitios web y MVPs",
+          "Sistemas internos",
+          "Apps móviles",
+          "Integraciones y APIs"
+        ]
+      },
+      "automate": {
+        "title": "Automatización",
+        "short": "IA y automatización en tus procesos",
+        "description": "Te ayudamos a usar IA con método, o la construimos por ti: automatizaciones y agentes conectados a tus sistemas.",
+        "list": [
+          "Programa de IA para empresas",
+          "Automatización de procesos",
+          "Agentes de IA a la medida",
+          "IA dentro de tu producto"
+        ]
+      },
+      "security": {
+        "title": "Seguridad",
+        "short": "Pruebas de seguridad para tu plataforma",
+        "description": "Un pentest completo para plataformas en producción, o una revisión más ligera para equipos que están empezando. Siempre con un reporte de cómo corregirlo.",
+        "list": [
+          "Pentest completo web y API",
+          "Revisión ligera para equipos pequeños",
+          "Reporte de correcciones",
+          "Reunión de resultados"
+        ]
+      },
+      "consulting": {
+        "title": "Consultoría",
+        "short": "Para personas, equipos y empresas",
+        "description": "Te ayudamos a elegir, configurar y usar la tecnología correcta, uno a uno, con tu equipo o para toda tu empresa.",
+        "list": [
+          "Sesiones uno a uno",
+          "Talleres para equipos",
+          "Programas para empresas",
+          "Bootcamps"
+        ]
+      }
+    }
+  },
+  "howWeWork": {
+    "badge": "Cómo trabajamos",
+    "titleStart": "De la primera llamada al",
+    "titleHighlight": "lanzamiento",
+    "description": "Tu proyecto avanza en cuatro pasos y siempre sabes en cuál está.",
+    "steps": {
+      "call": {
+        "title": "Agenda una llamada",
+        "description": "Te escuchamos y te decimos si somos la opción correcta."
+      },
+      "diagnosis": {
+        "title": "Diagnóstico",
+        "description": "Encontramos dónde la tecnología ayuda más."
+      },
+      "proposal": {
+        "title": "Propuesta",
+        "description": "Alcance, tiempos y precio, por escrito antes de empezar."
+      },
+      "build": {
+        "title": "Desarrollo y soporte",
+        "description": "Entregamos y te acompañamos después del lanzamiento."
       }
     }
   }

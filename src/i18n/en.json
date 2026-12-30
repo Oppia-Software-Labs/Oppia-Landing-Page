@@ -32,36 +32,41 @@
           "join": "Join"
         }
       }
-    }
+    },
+    "bookCall": "Book a call"
   },
   "hero": {
     "topTagline": "Clara, segura, sin adjetivos innecesarios.",
     "badge": "Create, explore and expand what's possible.",
-    "title": "We build decentralized systems designed for real-world impact.",
-    "description": "Technology that empowers people, builders, and organizations to move forward with confidence.",
-    "ctaPrimary": "Explore Projects",
-    "ctaSecondary": "Contact Us"
+    "title": "Create, explore and expand what's possible.",
+    "description": "A software factory that helps companies and people solve what they need with\ntechnology. We build your software, advise you, protect your platforms and teach you to\nuse what we build.",
+    "ctaPrimary": "Book a call",
+    "ctaSecondary": "See services"
   },
   "partners": {
     "title": "Powered by trusted brands"
   },
   "whoAreWe": {
     "title": "Who are we",
-    "description": "A technology & innovation studio. We don't just create products, we build solutions with purpose, engineered to make a difference.",
+    "description": "We build new software and improve the one you already have, so every client grows: implementing AI, modernizing their systems or starting from scratch.",
     "cards": {
       "functionality": {
         "title": "Functionality",
-        "description": "Decentralized systems only matter when they are usable, reliable, and accessible."
+        "description": "Software only matters when it is usable, reliable and accessible."
       },
       "simplicity": {
         "title": "Simplicity",
-        "description": "We focus on clarity over complexity, and long-term value over short-term hype."
+        "description": "Clarity over complexity, and long-term value over short-term hype."
       },
       "purpose": {
         "title": "Purpose",
-        "description": "We believe technology should solve real problems, making life easier and saving time."
+        "description": "Technology should solve real problems, make life easier and save time."
       }
-    }
+    },
+    "badge": "Who are we",
+    "titleStart": "A",
+    "titleHighlight": "software factory",
+    "titleEnd": "from Costa Rica"
   },
   "socialMedia": {
     "title": "Social Media",
@@ -69,7 +74,9 @@
   },
   "products": {
     "comingSoonCta": "Coming Soon",
-    "title": "Learn everything about our products",
+    "badge": "Products",
+    "titleStart": "Learn everything about our",
+    "titleHighlight": "products",
     "description": "Discover innovative solutions designed to transform how you interact with decentralized finance and real-world assets.",
     "neko": {
       "name": "Neko",
@@ -103,7 +110,7 @@
     }
   },
   "footer": {
-    "description": "We build decentralized systems with real-world impact. Technology that empowers people and organizations.",
+    "description": "A software factory from Costa Rica. We build, automate, protect and consult.",
     "links": {
       "title": "Links",
       "partners": "Partners",
@@ -129,35 +136,49 @@
       "github": "GitHub",
       "discord": "Discord"
     },
-    "copyright": "2026 © Oppia Labs - All Rights Reserved"
+    "copyright": "2026 © Oppia Labs. All rights reserved.",
+    "services": {
+      "title": "Services"
+    },
+    "company": {
+      "title": "Company",
+      "whoAreWe": "Who are we",
+      "projects": "Projects",
+      "team": "Team",
+      "faq": "FAQ"
+    },
+    "privacy": "Privacy policy"
   },
   "faq": {
-    "badge": "Have questions?",
+    "badge": "FAQ",
     "titleLine1": "We have every",
     "titleLine2": "answer you need",
-    "description": "Find answers to common questions about Oppia, our mission, technology, and how you can get involved.",
+    "description": "Find answers to common questions about Oppia, our services and how we work.",
     "faqsData": [
       {
-        "question": "What is Oppia?",
-        "answer": "Oppia Software Labs (OS Labs) is a Web3 innovation studio dedicated to building open-source, decentralized solutions with real-world impact. We believe in decentralization, transparency, and user empowerment. We create technology that makes a meaningful difference."
+        "question": "What does Oppia do?",
+        "answer": "Oppia Labs is a software factory that helps companies and people solve what they need with technology: we build their software, advise them, protect their platforms and teach them to use what we build."
       },
       {
-        "question": "What is the mission of Oppia?",
-        "answer": "To harness the potential of blockchain and Web3 technologies to design scalable, impactful solutions that improve how people interact with everyday systems; starting with social good, and expanding into DeFi and beyond."
+        "question": "Which services do you offer?",
+        "answer": "Four: we build custom software, automate processes with AI, protect platforms with security testing, and train individuals, teams and companies."
       },
       {
-        "question": "What techstack does Oppia use?",
-        "answer": "We have experimented with multiple techstacks across our projects, from Ethereum to Stellar and beyond. We are currently focused on building on Stellar, but we are always experimenting with new technologies and platforms."
+        "question": "Do you work with small companies?",
+        "answer": "Yes, with companies of any size. For example, we offer a full pentest for platforms in production or a lighter review for teams just starting."
       },
       {
-        "question": "What is Oppia most proud of?",
-        "answer": "Our commitment to building open-source, decentralized solutions with real-world impact. We are proud to be a part of the Web3 community and to be building technology that makes a meaningful difference."
+        "question": "How do we start?",
+        "answer": "Book a call. We learn what you need, review your processes if it helps, and send you a plan with scope and price before we start."
       },
       {
-        "question": "Can I contribute to Oppia?",
-        "answer": "Yes, we are always looking for new contributors to help us build in our open-source projects. Reach out to us if you are interested in contributing with Oppia or checkout our projects on platforms like Drips or GrantFox."
+        "question": "Where are you based?",
+        "answer": "In Costa Rica, working with companies across the country."
       }
-    ]
+    ],
+    "titleStart": "We have every",
+    "titleHighlight": "answer",
+    "titleEnd": "you need"
   },
   "cta": {
     "topTextLeft": "Connect with our community and stay updated\nwith the latest news.",
@@ -175,7 +196,8 @@
     "bottomDescription": "A technology & innovation studio. We don't just create products, we build solutions with purpose, engineered to make a difference.",
     "bottomCtaText": "Take control of your finances now",
     "discoverButton": "Discover",
-    "productsButton": "Products"
+    "productsButton": "Products",
+    "bookCall": "Book a call"
   },
   "projectPage": {
     "discoverTitle": "Discover What {name} is",
@@ -195,7 +217,9 @@
     }
   },
   "team": {
-    "title": "Meet Our Team",
+    "badge": "Team",
+    "titleStart": "Meet our",
+    "titleHighlight": "team",
     "description": "The talented individuals building the future of decentralized systems.",
     "profile": {
       "workExperience": "Work Experience",
@@ -413,6 +437,83 @@
             "description": "Intensive English program focused on professional and technical communication."
           }
         }
+      }
+    }
+  },
+  "services": {
+    "badge": "Services",
+    "titleStart": "Pick what your company",
+    "titleHighlight": "needs",
+    "description": "Four ways to work with us. Start with one, or combine them as your company grows.",
+    "explore": "Explore",
+    "items": {
+      "build": {
+        "title": "Build",
+        "short": "Custom software for your company",
+        "description": "From a landing page to the system that runs your operation. We also improve and modernize the software you already have.",
+        "list": [
+          "Websites and MVPs",
+          "Internal systems",
+          "Mobile apps",
+          "Integrations and APIs"
+        ]
+      },
+      "automate": {
+        "title": "Automate",
+        "short": "AI and automation in your processes",
+        "description": "We help you use AI with method, or we build it for you: automations and agents connected to your systems.",
+        "list": [
+          "AI for companies program",
+          "Process automation",
+          "Custom AI agents",
+          "AI inside your product"
+        ]
+      },
+      "security": {
+        "title": "Security",
+        "short": "Security testing for your platform",
+        "description": "A full pentest for platforms in production, or a lighter review for teams just starting. Always with a report on how to fix it.",
+        "list": [
+          "Full web and API pentest",
+          "Lighter review for small teams",
+          "Fix report",
+          "Results meeting"
+        ]
+      },
+      "consulting": {
+        "title": "Consulting",
+        "short": "For individuals, teams and companies",
+        "description": "We help you choose, set up and use the right technology, one-on-one, with your team or for your whole company.",
+        "list": [
+          "One-on-one sessions",
+          "Team workshops",
+          "Company programs",
+          "Bootcamps"
+        ]
+      }
+    }
+  },
+  "howWeWork": {
+    "badge": "How we work",
+    "titleStart": "From the first call to",
+    "titleHighlight": "launch",
+    "description": "Your project moves through four steps, and you always see where it is.",
+    "steps": {
+      "call": {
+        "title": "Book a call",
+        "description": "We listen and tell you if we are the right fit."
+      },
+      "diagnosis": {
+        "title": "Diagnosis",
+        "description": "We find where technology helps the most."
+      },
+      "proposal": {
+        "title": "Proposal",
+        "description": "Scope, timeline and price, written before we start."
+      },
+      "build": {
+        "title": "Build and support",
+        "description": "We deliver and stay with you after launch."
       }
     }
   }
