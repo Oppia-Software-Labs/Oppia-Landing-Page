@@ -10,7 +10,7 @@ import { DekoCard } from './DekoCard';
 import { useCarouselAnimation } from '@/hooks/useCarouselAnimation';
 import { CAROUSEL_CONFIG, CARD_POSITIONS } from '@/constants/carousel';
 import { gsap } from 'gsap';
-import { SectionHeader } from '@/components/ui/SectionHeader';
+import { SectionTitle } from '@/components/ui/SectionTitle';
 import { SECTION_SPACING, CONTAINER_PADDING } from '@/constants/layout';
 import { COLORS } from '@/constants/colors';
 import { productsVariants } from '@/animations/products';
@@ -153,10 +153,12 @@ export function Products() {
         viewport={{ once: false, margin: '-100px' }}
       >
         <motion.div variants={productsVariants.title}>
-          <SectionHeader
-            title={t('products.title')}
-            subtitle={t('products.description')}
-            className="mb-6"
+          <SectionTitle
+            badge={t('products.badge')}
+            titleStart={t('products.titleStart')}
+            titleHighlight={t('products.titleHighlight')}
+            description={t('products.description')}
+            className="mb-8"
           />
         </motion.div>
 

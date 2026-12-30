@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { useAppStore } from '@/store/store';
 import { useTranslations } from '@/i18n/i18n';
-import { SectionHeader } from '@/components/ui/SectionHeader';
+import { Highlight } from '@/components/ui/Highlight';
 import { SECTION_SPACING, CONTAINER_PADDING } from '@/constants/layout';
 import { whoAreWeVariants } from '@/animations/whoAreWe';
 
@@ -56,18 +56,25 @@ export function WhoAreWe() {
   return (
     <section className={`bg-black ${SECTION_SPACING.MEDIUM} ${CONTAINER_PADDING.HORIZONTAL}`}>
       <motion.div
-        className="mx-auto max-w-7xl"
+        className="mx-auto max-w-[1180px]"
         variants={whoAreWeVariants.container}
         initial="hidden"
         whileInView="show"
         viewport={{ once: false, margin: '-100px' }}
       >
-        <motion.div variants={whoAreWeVariants.title}>
-          <SectionHeader
-            title={t('whoAreWe.title')}
-            subtitle={t('whoAreWe.description')}
-            className="mb-6 md:mb-10"
-          />
+        <motion.div
+          variants={whoAreWeVariants.title}
+          className="mb-10 flex flex-wrap items-center justify-between gap-6 md:mb-12"
+        >
+          <div className="flex max-w-[620px] flex-col gap-4">
+            <span className="self-start rounded-full bg-[#1c1c1f] px-3.5 py-1.5 text-[13px] font-medium text-[#d4d4d8]">
+              {t('whoAreWe.badge')}
+            </span>
+            <h2 className="m-0 text-[clamp(30px,4vw,46px)] font-normal leading-[1.1] tracking-[-0.02em] text-white">
+              {t('whoAreWe.titleStart')} <Highlight>{t('whoAreWe.titleHighlight')}</Highlight> {t('whoAreWe.titleEnd')}
+            </h2>
+          </div>
+          <p className="m-0 max-w-[420px] text-base leading-relaxed text-[#a1a1aa]">{t('whoAreWe.description')}</p>
         </motion.div>
         <motion.div
           className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 lg:gap-10 items-start"

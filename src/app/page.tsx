@@ -6,9 +6,9 @@ import { useSmoothScroll } from '@/hooks/useSmoothScroll';
 import { useAppStore } from '@/store/store';
 import { Navbar } from '@/components/ui/navbar/Navbar';
 import { Hero } from '@/modules/hero/Hero';
-import { Partners } from '@/modules/partners/Partners';
 import { WhoAreWe } from '@/modules/who-are-we/WhoAreWe';
-import { SocialMedia } from '@/modules/social-media/SocialMedia';
+import { Services } from '@/modules/services/Services';
+import { HowWeWork } from '@/modules/how-we-work/HowWeWork';
 import { Products } from '@/modules/products/Products';
 import { Team } from '@/modules/team/Team';
 import { CTA } from '@/modules/cta/CTA';
@@ -49,6 +49,7 @@ export default function Home() {
       <AnimatePresence mode="wait">
         <motion.div
           key={locale}
+          className="overflow-x-clip"
           initial={localeTransition.initial}
           animate={localeTransition.animate}
           exit={localeTransition.exit}
@@ -57,20 +58,20 @@ export default function Home() {
           <section id="hero">
             <Hero />
           </section>
-          <section id="partners">
-            <Partners />
-          </section>
           <section id="who-are-we">
             <WhoAreWe />
+          </section>
+          <section id="services">
+            <Services />
+          </section>
+          <section id="how-we-work">
+            <HowWeWork />
           </section>
           <section id="products">
             <Products />
           </section>
           <section id="team">
             <Team />
-          </section>
-          <section id="social-media">
-            <SocialMedia />
           </section>
           <section id="faq">
             <FAQ />

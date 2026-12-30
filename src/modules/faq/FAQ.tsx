@@ -4,8 +4,8 @@ import { useAppStore } from '@/store/store';
 import { useTranslations } from '@/i18n/i18n';
 import { X } from 'lucide-react'; 
 import { ChevronDown } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { SectionHeader } from '@/components/ui/SectionHeader';
+import { motion } from 'framer-motion';
+import { Highlight } from '@/components/ui/Highlight';
 import { SECTION_SPACING, CONTAINER_PADDING } from '@/constants/layout';
 import { faqVariants } from '@/animations/faq';
 
@@ -23,170 +23,96 @@ export function FAQ() {
   const faqsData = (t('faq.faqsData') as unknown) as FAQItem[] || [];
 
   return (
-    <section className={`bg-black ${SECTION_SPACING.MEDIUM} ${CONTAINER_PADDING.HORIZONTAL}`}>
+    <section className={`bg-black [overflow-anchor:none] ${SECTION_SPACING.MEDIUM} ${CONTAINER_PADDING.HORIZONTAL}`}>
       <motion.div
-        className="mx-auto max-w-4xl"
+        className="mx-auto flex max-w-[1180px] flex-wrap gap-12"
         variants={faqVariants.container}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: false, amount: 0.2 }}
+        viewport={{ once: true, amount: 0.2 }}
       >
-        <motion.div variants={faqVariants.title}>
-          <SectionHeader
-            title={
-              <>
-                <span>{t('faq.titleLine1')}</span>
-                <br />
-                <span>{t('faq.titleLine2')}</span>
-              </>
-            }
-            subtitle={t('faq.description')}
-            subtitleClassName="mx-auto max-w-xl"
-            className="mb-8"
-          />
+        <motion.div variants={faqVariants.title} className="flex flex-[1_1_320px] flex-col gap-4">
+          <span className="self-start rounded-full bg-[#1c1c1f] px-3.5 py-1.5 text-[13px] font-medium text-[#d4d4d8]">
+            {t('faq.badge')}
+          </span>
+          <h2 className="m-0 text-[clamp(30px,4vw,46px)] font-normal leading-[1.1] tracking-[-0.02em] text-white">
+            {t('faq.titleStart')} <Highlight>{t('faq.titleHighlight')}</Highlight> {t('faq.titleEnd')}
+          </h2>
+          <p className="m-0 max-w-[360px] text-base leading-relaxed text-[#a1a1aa]">{t('faq.description')}</p>
         </motion.div>
 
         <motion.div
-          className="space-y-4"
+          className="flex-[1.6_1_480px] space-y-4"
           variants={faqVariants.items}
         >
-          {faqsData.map((faq, index) => (
-            <motion.div
-              key={index}
-              layout
-              variants={faqVariants.item}
-              animate={{
-                borderColor: faqOpenIndex === index ? 'transparent' : '#303130',
-              }}
-              transition={{
-                layout: {
-                  duration: 0.55,
-                  ease: [0.32, 1, 0.5, 1],
-                },
-                borderColor: {
-                  duration: 0.3,
-                  ease: [0.32, 1, 0.5, 1],
-                },
-              }}
-              className={`relative overflow-hidden rounded-2xl transition-[background,border-color] duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] ${
-                faqOpenIndex === index
-                  ? 'border-transparent bg-gradient-to-b from-[#03A7FF] to-[#00398F]'
-                  : 'border bg-[#080808] hover:border-[#303130]'
-              }`}
-            >
-              <button
-                onClick={() => setFaqOpenIndex(faqOpenIndex === index ? null : index)}
-                className={`flex w-full items-start justify-between text-left ${
-                  faqOpenIndex === index ? 'p-4 pb-2 sm:p-6 sm:pb-3' : 'p-4 sm:p-6'
-                }`}
-                aria-expanded={faqOpenIndex === index}
-                aria-label={faqOpenIndex === index ? 'Close answer' : 'Open answer'}
+          {faqsData.map((faq, index) => {
+            const isOpen = faqOpenIndex === index;
+
+            return (
+              <motion.div
+                key={index}
+                variants={faqVariants.item}
+                className="relative overflow-hidden rounded-2xl bg-[#080808] ring-1 ring-inset ring-[#303130]"
               >
-                <div className="flex items-center justify-between w-full">
-                    <motion.h2 
-                      animate={{
-                        color: faqOpenIndex === index ? '#ffffff' : '#cececf',
-                      }}
-                      transition={{
-                        duration: 0.3,
-                        ease: [0.4, 0, 0.2, 1],
-                      }}
-                      className="ml-3 text-md font-medium leading-relaxed sm:text-xl"
-                    >
-                    {faq.question}
-                    </motion.h2>
-                    <div className="flex-shrink-0 mr-3">
-                      <motion.div
-                        initial={false}
-                        animate={{
-                          backgroundColor: faqOpenIndex === index ? '#ffffff' : '#151515',
-                        }}
-                        whileHover={{
-                          backgroundColor: faqOpenIndex === index ? 'rgba(255, 255, 255, 0.8)' : 'rgba(21, 21, 21, 0.8)',
-                        }}
-                        transition={{
-                          duration: 0.3,
-                          ease: [0.4, 0, 0.2, 1],
-                        }}
-                        className="flex h-10 w-10 items-center justify-center rounded-full"
-                      >
-                        <AnimatePresence mode="wait">
-                          {faqOpenIndex === index ? (
-                            <motion.div
-                              key="close"
-                              initial={{ opacity: 0 }}
-                              animate={{ opacity: 1 }}
-                              exit={{ opacity: 0 }}
-                              transition={{
-                                duration: 0.2,
-                                ease: [0.4, 0, 0.2, 1],
-                              }}
-                            >
-                              <X className="h-4 w-4 text-[#03A7FF]" />
-                            </motion.div>
-                          ) : (
-                            <motion.div
-                              key="open"
-                              initial={{ opacity: 0 }}
-                              animate={{ opacity: 1 }}
-                              exit={{ opacity: 0 }}
-                              transition={{
-                                duration: 0.2,
-                                ease: [0.4, 0, 0.2, 1],
-                              }}
-                            >
-                              <ChevronDown className="h-5 w-5 text-white" />
-                            </motion.div>
-                          )}
-                        </AnimatePresence>
-                      </motion.div>
-                    </div>
-                </div>
-              </button>
-              <AnimatePresence initial={false}>
-                {faqOpenIndex === index && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{
-                      height: {
-                        duration: 0.55,
-                        ease: [0.32, 1, 0.5, 1],
-                      },
-                      opacity: {
-                        duration: 0.3,
-                        ease: [0.32, 1, 0.5, 1],
-                      },
-                    }}
-                    className="overflow-hidden origin-top"
+                <div
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute inset-0 bg-gradient-to-b from-[#03A7FF] to-[#00398F] transition-opacity duration-300 ${
+                    isOpen ? 'opacity-100' : 'opacity-0'
+                  }`}
+                />
+                <h3 className="relative m-0">
+                  <button
+                    type="button"
+                    id={`faq-question-${index}`}
+                    onClick={() => setFaqOpenIndex(isOpen ? null : index)}
+                    className="flex w-full items-center justify-between gap-4 px-7 py-4 text-left sm:px-9 sm:py-6"
+                    aria-expanded={isOpen}
+                    aria-controls={`faq-answer-${index}`}
                   >
-                    <div className="pl-4 mr-18 ml-3 pb-4 pt-0 sm:px-6 sm:pb-6 sm:pt-0">
-                      <motion.p
-                        initial={{ opacity: 0, y: -6 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{
-                          opacity: 0,
-                          transition: {
-                            duration: 0.2,
-                            ease: [0.32, 1, 0.5, 1],
-                          },
-                        }}
-                        transition={{
-                          duration: 0.35,
-                          delay: 0.08,
-                          ease: [0.32, 1, 0.5, 1],
-                        }}
-                        className="text-sm leading-relaxed text-white"
-                      >
-                        {faq.answer}
-                      </motion.p>
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </motion.div>
-          ))}
+                    <span
+                      className={`text-base font-medium leading-relaxed transition-colors duration-300 sm:text-xl ${
+                        isOpen ? 'text-white' : 'text-[#cececf]'
+                      }`}
+                    >
+                      {faq.question}
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className={`relative h-10 w-10 shrink-0 rounded-full transition-colors duration-300 ${
+                        isOpen ? 'bg-white' : 'bg-[#151515]'
+                      }`}
+                    >
+                      <X
+                        className={`absolute left-3 top-3 h-4 w-4 text-[#03A7FF] transition-opacity duration-200 ${
+                          isOpen ? 'opacity-100' : 'opacity-0'
+                        }`}
+                      />
+                      <ChevronDown
+                        className={`absolute left-2.5 top-2.5 h-5 w-5 text-white transition-opacity duration-200 ${
+                          isOpen ? 'opacity-0' : 'opacity-100'
+                        }`}
+                      />
+                    </span>
+                  </button>
+                </h3>
+                {/* One CSS transition: the tab that closes and the one that opens always move together */}
+                <div
+                  id={`faq-answer-${index}`}
+                  role="region"
+                  aria-labelledby={`faq-question-${index}`}
+                  className={`relative grid transition-[grid-template-rows,visibility] duration-[400ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none ${
+                    isOpen ? 'visible grid-rows-[1fr]' : 'invisible grid-rows-[0fr]'
+                  }`}
+                >
+                  <div className="min-h-0 overflow-hidden">
+                    <p className="m-0 px-7 pb-5 pr-14 text-sm leading-relaxed text-white sm:px-9 sm:pb-7 sm:pr-24">
+                      {faq.answer}
+                    </p>
+                  </div>
+                </div>
+              </motion.div>
+            );
+          })}
         </motion.div>
       </motion.div>
     </section>

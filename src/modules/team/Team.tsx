@@ -6,7 +6,7 @@ import { useTranslations } from '@/i18n/i18n';
 import { useMomentumHover } from '@/hooks/useMomentumHover';
 import { teamMembers } from '@/utils/getTeamMembers';
 import { TeamCard } from '@/components/team/TeamCard';
-import { SectionHeader } from '@/components/ui/SectionHeader';
+import { SectionTitle } from '@/components/ui/SectionTitle';
 import { SECTION_SPACING, CONTAINER_PADDING } from '@/constants/layout';
 import { teamVariants } from '@/animations/team';
 
@@ -42,10 +42,12 @@ export function Team() {
         viewport={{ once: false, margin: '-100px' }}
       >
         <motion.div variants={teamVariants.title}>
-          <SectionHeader
-            title={t('team.title')}
-            subtitle={t('team.description')}
-            className="mb-6 md:mb-10"
+          <SectionTitle
+            badge={t('team.badge')}
+            titleStart={t('team.titleStart')}
+            titleHighlight={t('team.titleHighlight')}
+            description={t('team.description')}
+            className="mb-10 md:mb-12"
           />
         </motion.div>
       </motion.div>

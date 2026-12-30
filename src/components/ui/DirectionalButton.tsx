@@ -58,6 +58,7 @@ export function DirectionalButton({
       <Link
         ref={buttonRef as React.LegacyRef<HTMLAnchorElement>}
         href={href}
+        {...(/^https?:\/\//.test(href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
         className={baseStyles}
         data-theme={variant}
         data-btn-hover=""
